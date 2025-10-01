@@ -1,0 +1,10 @@
+# Tipe Data Tuple
+x = (100,200,300)
+y = ('satu','dua','tiga')
+print(type(x))
+print(type(y))
+print(x)
+print(y[0])
+print(y[1])
+x = (150, x[1],)
+print(x)

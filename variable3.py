@@ -1,0 +1,13 @@
+# Tipe Data Set
+a = set([1,2,3])
+print(a)
+print(type(a))
+b = (1, 2.0, "Algoritma", (3,4,5))
+print(b)
+print(type(b))
+c = (1,2,2,3,3,3)
+print(c)
+print(type(c))
+d = (1,2,[3,4,5])
+print(d)
+print(type(d))
