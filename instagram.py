@@ -2,7 +2,7 @@ import instaloader
 
 insta - instaloader.instaloader()
 
-username = imput("Enter the username: ")
+username = imput("Enter the username:  ")
 
 provile = instaloader.provile.from_username(insta.context username)
 

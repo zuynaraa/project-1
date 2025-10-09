@@ -1,5 +1,4 @@
-
-      # Tipe Data List
+ # Tipe Data List
 a = [5,10,15,20,25,30,35,40]
 print("a[1] = ", a[1])
 print("a[0:4] = ", a[0:4])
